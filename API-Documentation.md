@@ -3,28 +3,29 @@
     * `POST /api/spots`
   * Get a list of all spots
     * `GET /api/spots`
+  * See information on a single spot
+    * `GET /api/spots/:spotId`
   * Edit a spot in profile page with a modal
-    * `PUT /api/:spotId`
+    * `PUT /api/spots/:spotId`
   * Delete a spot in profile page with a modal
-    * `DELETE /api/:spotId`
+    * `DELETE /api/spots/:spotId`
 
 ### Bookings
   * Creates new booking
     * `POST /api/bookings`
   * Get a list of bookings if user owns spot
-    * `GET /api/:spotId/bookings`
+    * `GET /api/bookings/:spotId`
   * Delete a booking
-    * `DELETE /api/:bookingId`
+    * `DELETE /api/bookings/:bookingId`
 
 ### Reviews
   * Create a new review with a modal
     * `POST /api/reviews`
-  * See all reviews on a spot
-    * `GET /api/:spotId`
+  * Reviews can be seen on the single spot page
   * Edit a posted review
-    * `PUT /api/:reviewId`
+    * `PUT /api/reviews/:reviewId`
   * Delete a posted review
-    * `DELETE /api/:reviewId`
+    * `DELETE /api/reviews/:reviewId`
 
 ### Messaging
   * Send a message to spot owner
