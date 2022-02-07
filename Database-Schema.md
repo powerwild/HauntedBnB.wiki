@@ -52,3 +52,14 @@
 | review         | text           | not null            |
 | createdAt      | datetime       | not null            |
 | updatedAt      | datetime       | not null            |
+
+# Messages
+| column name    | data type      |  details            |
+|----------------|----------------|---------------------|
+| id             | integer        | not null, PK        |
+| recipient      | integer        | not null, FK(Users) |
+| sender         | integer        | not null, FK(Users) |
+| spotId         | integer        | not null, FK(Spots) |
+| message        | text           | not null            |
+| createdAt      | datetime       | not null            |
+| updatedAt      | datetime       | not null            |
