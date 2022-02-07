@@ -21,3 +21,6 @@
 ### User Profile
   * Users can choose to see a list of bookings or a list of owned spots
   * Users can edit and delete bookings and spots through the profile page
+
+### Search Bar
+  * Search Bar will search by city or state
