@@ -8,6 +8,14 @@
   * Delete a spot in profile page with a modal
     * `DELETE /api/:spotId`
 
+### Bookings
+  * Creates new booking
+    * `POST /api/bookings`
+  * Get a list of bookings if user owns spot
+    * `GET /api/:spotId/bookings`
+  * Delete a booking
+    * `DELETE /api/:bookingId`
+
 ### Reviews
   * Create a new review with a modal
     * `POST /api/reviews`
@@ -18,9 +26,14 @@
   * Delete a posted review
     * `DELETE /api/:reviewId`
 
-### User Profile
-  * Users can choose to see a list of bookings or a list of owned spots
-  * Users can edit and delete bookings and spots through the profile page
+### Messaging
+  * Send a message to spot owner
+    * `POST /api/:spotId`
+  * See all sent message and recieved messages
+    * `GET /api/:userId/messages`
+  * Delete old messages
+    * `DELETE /api/:messageId`
+
 
 ### Search Bar
   * Search Bar will search by city or state
