@@ -57,8 +57,8 @@
 | column name    | data type      |  details            |
 |----------------|----------------|---------------------|
 | id             | integer        | not null, PK        |
-| recipient      | integer        | not null, FK(Users) |
-| sender         | integer        | not null, FK(Users) |
+| recipientId    | integer        | not null, FK(Users) |
+| senderId       | integer        | not null, FK(Users) |
 | spotId         | integer        | not null, FK(Spots) |
 | message        | text           | not null            |
 | createdAt      | datetime       | not null            |
