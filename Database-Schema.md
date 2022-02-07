@@ -6,8 +6,6 @@
 | username       | string         | not null, unique |
 | email          | string         | not null, unique |
 | hashedPassword | binary string  | not null         |
-| createdAt      | datetime       | not null         |
-| updatedAt      | datetime       | not null         |
 
 # Spots
 | column name    | data type      |  details           |
