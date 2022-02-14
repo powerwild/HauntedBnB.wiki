@@ -10,14 +10,6 @@
   * Delete a spot in profile page with a modal
     * `DELETE /api/spots/:spotId`
 
-### Bookings
-  * Creates new booking
-    * `POST /api/bookings`
-  * Get a list of bookings if user owns spot
-    * `GET /api/bookings/:spotId`
-  * Delete a booking
-    * `DELETE /api/bookings/:bookingId`
-
 ### Reviews
   * Create a new review with a modal
     * `POST /api/reviews`
@@ -26,6 +18,18 @@
     * `PUT /api/reviews/:reviewId`
   * Delete a posted review
     * `DELETE /api/reviews/:reviewId`
+
+
+## COMING SOON
+
+### Bookings
+  * Creates new booking
+    * `POST /api/bookings`
+  * Get a list of bookings if user owns spot
+    * `GET /api/bookings/:spotId`
+  * Delete a booking
+    * `DELETE /api/bookings/:bookingId`
+
 
 ### Messaging
   * Send a message to spot owner
