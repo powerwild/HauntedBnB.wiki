@@ -1,4 +1,10 @@
-
+Table merchant_periods {
+  id int [pk]
+  merchant_id int
+  country_code int
+  start_date datetime
+  end_date datetime
+}
 # Users
 | column name    | data type      |  details         |
 |----------------|----------------|------------------|
